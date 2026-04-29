@@ -2,15 +2,15 @@
 
 :root {
   --background: #F8F5F0; /* Cream */
-  --foreground: #1A1A1A; /* Charcoal */
-  --gold: #C9A14A;
+  --foreground: #1D3D33; /* Dark Emerald */
+  --gold: #C6A664; /* Classic Gold */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-gold: var(--gold);
-  --color-charcoal: #1A1A1A;
+  --color-charcoal: #1D3D33; /* Mapped to Emerald for global application */
   --color-cream: #F8F5F0;
   --font-sans: var(--font-inter);
   --font-serif: var(--font-playfair);

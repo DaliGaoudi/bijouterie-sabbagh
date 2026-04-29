@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, Phone } from "lucide-react";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -23,8 +24,9 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="font-serif text-2xl font-bold text-charcoal tracking-wider">
-              SABBAGH
+            <Link href="/" className="flex items-center gap-3">
+              <Image src="/logo.png" alt="Bijouterie Sabbagh Logo" width={48} height={48} className="rounded-full" />
+              <span className="font-serif text-2xl font-bold text-charcoal tracking-wider hidden sm:block">SABBAGH</span>
             </Link>
           </div>
           

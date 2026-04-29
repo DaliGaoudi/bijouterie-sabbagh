@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { MapPin, Phone, Clock, Star } from "lucide-react";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -8,7 +9,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           
           <div>
-            <h3 className="font-serif text-2xl mb-6 text-gold tracking-wider">SABBAGH</h3>
+            <div className="flex items-center gap-3 mb-6">
+              <Image src="/logo.png" alt="Bijouterie Sabbagh Logo" width={56} height={56} className="rounded-full" />
+              <h3 className="font-serif text-2xl text-gold tracking-wider">SABBAGH</h3>
+            </div>
             <p className="text-cream/80 mb-6 leading-relaxed max-w-sm">
               L'héritage rencontre l'élégance moderne au cœur de Sousse. Deux générations de savoir-faire de confiance et de créations joaillières exceptionnelles.
             </p>
